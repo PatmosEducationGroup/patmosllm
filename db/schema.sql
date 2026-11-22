@@ -2,10 +2,10 @@
 -- PostgreSQL database dump
 --
 
-\restrict CmX0eIu9DpvBC3NsZAKgrlj3uUOCLhrgVlpDRBYIpcc8dTgitmy4D2UMm95rReK
+\restrict x0vMQ61jKOa4xWrRVDAM89hOetYk38X2ityGkwNpxIgSSv2s9LjuGPvhN8Pn6z0
 
 -- Dumped from database version 17.6
--- Dumped by pg_dump version 17.12 (Ubuntu 17.12-1.pgdg24.04+1)
+-- Dumped by pg_dump version 17.12 (Ubuntu 17.12-1.pgdg26.04+1)
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -4061,5 +4061,5 @@ ALTER TABLE public.waitlist_signups ENABLE ROW LEVEL SECURITY;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict CmX0eIu9DpvBC3NsZAKgrlj3uUOCLhrgVlpDRBYIpcc8dTgitmy4D2UMm95rReK
+\unrestrict x0vMQ61jKOa4xWrRVDAM89hOetYk38X2ityGkwNpxIgSSv2s9LjuGPvhN8Pn6z0
 
