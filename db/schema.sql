@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict x0vMQ61jKOa4xWrRVDAM89hOetYk38X2ityGkwNpxIgSSv2s9LjuGPvhN8Pn6z0
+\restrict JfospOrozd7HXYpkRd7foOYQA0AMu8yeEHz7r60TCAFk4vlBI70sOt9g8qFvGaC
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12 (Ubuntu 17.12-1.pgdg26.04+1)
@@ -4061,5 +4061,5 @@ ALTER TABLE public.waitlist_signups ENABLE ROW LEVEL SECURITY;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict x0vMQ61jKOa4xWrRVDAM89hOetYk38X2ityGkwNpxIgSSv2s9LjuGPvhN8Pn6z0
+\unrestrict JfospOrozd7HXYpkRd7foOYQA0AMu8yeEHz7r60TCAFk4vlBI70sOt9g8qFvGaC
 
